@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>100 Diabetes-Friendly Recipes: Simple, Low-Sugar Meals</title>
+<style>
+:root{--bg:#fbf8f2;--surface:#ffffff;--text:#1f2a24;--muted:#5b6a62;--green:#2f7a52;--green-d:#1f5a3a;--accent:#e9a23b;--line:#e6e0d3;--soft:#eef5ef;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--bg:#121815;--surface:#1b2420;--text:#eef3ef;--muted:#a3b2a9;--green:#4fb07c;--green-d:#3d9467;--accent:#f0b552;--line:#2c3832;--soft:#18241d}}
+:root[data-theme="dark"]{--bg:#121815;--surface:#1b2420;--text:#eef3ef;--muted:#a3b2a9;--green:#4fb07c;--green-d:#3d9467;--accent:#f0b552;--line:#2c3832;--soft:#18241d}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 Georgia,"Times New Roman",serif}
+h1,h2,h3,.btn,.tag{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+section{padding:56px 0}
+h1{font-size:clamp(32px,6vw,52px);line-height:1.1;margin:0 0 16px;letter-spacing:-.02em}
+h2{font-size:clamp(26px,4vw,34px);line-height:1.2;margin:0 0 14px;text-align:center}
+.lead{font-size:19px;color:var(--muted);margin:0 0 24px}
+.tag{display:inline-block;background:var(--soft);color:var(--green);font-weight:700;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:99px;margin-bottom:16px}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-weight:700;font-size:18px;padding:16px 30px;border-radius:12px;box-shadow:0 6px 18px rgba(47,122,82,.3);transition:transform .15s,background .15s}
+.btn:hover{background:var(--green-d);transform:translateY(-2px)}
+.hero{display:grid;grid-template-columns:1.2fr 1fr;gap:40px;align-items:center;padding-top:40px}
+.price-line{margin:18px 0 0;font:15px system-ui,sans-serif;color:var(--muted)}
+.price-line b{color:var(--text);font-size:20px}
+.book{margin:0 auto;width:min(290px,80%);aspect-ratio:3/4;border-radius:6px 14px 14px 6px;background:linear-gradient(150deg,var(--green),var(--green-d));color:#fff;padding:28px 24px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:-10px 14px 34px rgba(0,0,0,.28);border-left:8px solid rgba(0,0,0,.25);font-family:system-ui,sans-serif}
+.book small{letter-spacing:.14em;text-transform:uppercase;opacity:.85;font-size:12px}
+.book strong{font:700 clamp(54px,9vw,76px)/1 Georgia,serif}
+.book span{font:700 22px/1.2 Georgia,serif}
+.book em{font-style:normal;background:var(--accent);color:#2a1c00;padding:6px 10px;border-radius:6px;font-size:13px;font-weight:700;align-self:flex-start}
+.strip{background:var(--soft);padding:26px 0}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;text-align:center;font-family:system-ui,sans-serif}
+.stats b{display:block;font-size:28px;color:var(--green)}
+.stats span{font-size:14px;color:var(--muted)}
+.grid{display:grid;gap:18px;margin-top:28px}
+.g2{grid-template-columns:repeat(2,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.ico{font-size:28px;margin-bottom:8px}
+.cats .card{text-align:center;padding:18px 12px}
+.cats .card h3{font-size:16px;margin:0}
+.check{list-style:none;padding:0;margin:20px 0 0;display:grid;gap:12px}
+.check li{padding-left:34px;position:relative}
+.check li:before{content:"✓";position:absolute;left:0;top:2px;width:24px;height:24px;border-radius:50%;background:var(--green);color:#fff;text-align:center;font:700 14px/24px system-ui}
+.alt{background:var(--soft)}
+.offer{max-width:520px;margin:28px auto 0;background:var(--surface);border:2px solid var(--green);border-radius:18px;padding:32px 26px;text-align:center}
+.offer .price{font:800 54px/1 system-ui,sans-serif;color:var(--green);margin:10px 0 4px}
+.offer ul{list-style:none;padding:0;margin:18px 0 24px;text-align:left;display:grid;gap:8px;font-size:16px}
+.offer li:before{content:"✓ ";color:var(--green);font-weight:700}
+.fine{font:14px system-ui,sans-serif;color:var(--muted);margin-top:14px}
+details{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px 20px;margin-top:12px}
+details p{margin:10px 0 0;color:var(--muted);font-size:16px}
+summary{font:700 17px system-ui,sans-serif;cursor:pointer}
+.disc{font-size:14px;color:var(--muted);text-align:center;max-width:720px;margin:0 auto;padding:30px 20px 40px}
+.g3{grid-template-columns:repeat(3,1fr)}
+.rc{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden;font-family:system-ui,sans-serif;font-size:15px}
+.rc header{padding:16px 18px;color:#fff}
+.rc header small{letter-spacing:.1em;text-transform:uppercase;font-size:11px;opacity:.9}
+.rc header h3{margin:4px 0 0;font:700 21px/1.2 Georgia,serif}
+.rc .meta{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;padding:12px 10px;background:var(--soft);text-align:center;font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.rc .meta b{display:block;color:var(--text);font-size:14px;text-transform:none;letter-spacing:0}
+.rc .body{padding:6px 18px 18px}
+.rc h4{margin:14px 0 6px;font-size:13px;text-transform:uppercase;letter-spacing:.08em;color:var(--green)}
+.rc ul,.rc ol{margin:0;padding-left:20px}
+.rc li{margin:4px 0}
+.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin:18px 0 6px;font-family:system-ui,sans-serif}
+.chips span{background:var(--surface);border:1px solid var(--line);border-radius:99px;padding:6px 14px;font-size:14px}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:var(--surface);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom,0px));display:none;justify-content:space-between;align-items:center;gap:12px;font:700 16px system-ui,sans-serif;z-index:20}
+.sticky .btn{padding:11px 20px;font-size:16px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center}.hero .book{order:-1;width:200px}.stats,.g4{grid-template-columns:repeat(2,1fr)}.g2,.g3{grid-template-columns:1fr}.cats{grid-template-columns:repeat(2,1fr)}.sticky{display:flex}body{padding-bottom:70px}section{padding:44px 0}}
+</style>
+</head>
+<body>
+
+<header class="wrap hero">
+  <div>
+    <span class="tag">100 recipes · Instant PDF download</span>
+    <h1>“What can I cook tonight?” Now you’ll always have an answer.</h1>
+    <p class="lead">100 simple, diabetes-friendly recipes for breakfast, lunch, dinner, snacks and dessert. Everyday ingredients, short steps, and the time shown on every page. Open it, pick one, start cooking.</p>
+    <a class="btn" data-cta href="#">Get the cookbook – $14.99</a>
+    <p class="price-line"><b>$14.99</b> · about 15¢ per recipe · one-time payment · 7-day money-back guarantee</p>
+  </div>
+  <div class="book" aria-label="Book cover mockup">
+    <small>Diabetes Friendly Eats</small>
+    <div><strong>100</strong><br><span>Diabetes-Friendly Recipes</span></div>
+    <em>Simple · Low-sugar</em>
+  </div>
+</header>
+
+<div class="strip"><div class="wrap stats">
+  <div><b>100</b><span>recipes</span></div>
+  <div><b>8</b><span>meal categories</span></div>
+  <div><b>15 min</b><span>or less for many recipes</span></div>
+  <div><b>PDF</b><span>instant download</span></div>
+</div></div>
+
+<section>
+  <div class="wrap" style="max-width:760px">
+    <h2>It’s 6 p.m. and you’re staring into the fridge</h2>
+    <p style="text-align:center;color:var(--muted)">When you’re watching what you eat, dinner stops being simple. Breakfast is eggs again. Lunch is the same salad. Snacks are whatever is closest. It gets boring fast, and boring is how good intentions fade.</p>
+    <p style="text-align:center;color:var(--muted)"><b style="color:var(--text)">Now imagine this instead:</b> you open the book, pick a recipe, see the time at a glance, and start cooking. No searching. No second-guessing. Just a good meal on the table, and 99 more waiting for you.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>100 recipes. 8 categories. Your whole day, covered.</h2>
+    <p class="lead" style="text-align:center">From a quick breakfast to a dessert you can enjoy with a clear head, there’s a recipe for every craving and every moment.</p>
+    <div class="grid g4 cats">
+      <div class="card"><div class="ico">🍳</div><h3>Breakfast</h3></div>
+      <div class="card"><div class="ico">🥗</div><h3>Lunch</h3></div>
+      <div class="card"><div class="ico">🍗</div><h3>Dinner</h3></div>
+      <div class="card"><div class="ico">🥜</div><h3>Snacks</h3></div>
+      <div class="card"><div class="ico">🍲</div><h3>Soups &amp; Salads</h3></div>
+      <div class="card"><div class="ico">🥦</div><h3>Side Dishes</h3></div>
+      <div class="card"><div class="ico">🍓</div><h3>Desserts</h3></div>
+      <div class="card"><div class="ico">🥤</div><h3>Drinks</h3></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Made for real kitchens and real weeknights</h2>
+    <div class="grid g2">
+      <div class="card"><div class="ico">⏱️</div><h3>Know the time before you start</h3><p>Prep and cook time on every recipe. Many need no cooking at all or take 15 minutes or less.</p></div>
+      <div class="card"><div class="ico">🛒</div><h3>Ingredients you already know</h3><p>Eggs, chicken, chickpeas, Greek yogurt, vegetables. No hunting for strange ingredients. Your regular supermarket is enough.</p></div>
+      <div class="card"><div class="ico">👩‍🍳</div><h3>Short steps anyone can follow</h3><p>Servings, difficulty level, ingredients and a simple method in a few short steps. No chef skills needed.</p></div>
+      <div class="card"><div class="ico">📖</div><h3>Full index</h3><p>Jump straight to the recipe you want. Read it on your phone, tablet or print it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap" style="max-width:760px">
+    <h2>This cookbook is for you if…</h2>
+    <ul class="check">
+      <li>You live with diabetes or prediabetes and want fresh meal ideas</li>
+      <li>You cook for someone you love who is managing diabetes</li>
+      <li>You’re tired of eating the same few meals on repeat</li>
+      <li>You want quick, simple recipes after a long day</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Try 3 recipes from the book</h2>
+    <p class="lead" style="text-align:center">This is exactly how every recipe looks inside: time, servings, ingredients and a short method.</p>
+    <div class="grid g3">
+      <article class="rc">
+        <header style="background:#c98a1b"><small>Breakfast · Recipe 001</small><h3>Spinach &amp; Tomato Egg Muffins</h3></header>
+        <div class="meta"><div>Prep<b>10 min</b></div><div>Cook<b>20 min</b></div><div>Serves<b>3</b></div><div>Level<b>Easy</b></div></div>
+        <div class="body">
+          <h4>Ingredients</h4>
+          <ul><li>6 eggs</li><li>½ cup chopped spinach</li><li>½ cup diced bell pepper</li><li>¼ cup chopped onion</li><li>½ cup chopped cherry tomatoes</li><li>1 tsp olive oil</li><li>Black pepper</li></ul>
+          <h4>Method</h4>
+          <ol><li>Heat oven to 190°C (375°F).</li><li>Whisk eggs; stir in vegetables and pepper.</li><li>Divide into 6 lightly oiled muffin cups.</li><li>Bake 18–20 minutes, until fully set.</li></ol>
+        </div>
+      </article>
+      <article class="rc">
+        <header style="background:#2d6a4f"><small>Lunch · Recipe 019</small><h3>Quinoa Roasted Vegetable Bowl</h3></header>
+        <div class="meta"><div>Prep<b>10 min</b></div><div>Cook<b>22 min</b></div><div>Serves<b>2</b></div><div>Level<b>Easy</b></div></div>
+        <div class="body">
+          <h4>Ingredients</h4>
+          <ul><li>1 cup cooked quinoa</li><li>1 zucchini</li><li>1 red bell pepper</li><li>1 cup broccoli florets</li><li>1 tbsp olive oil</li><li>Lemon juice</li><li>Parsley</li></ul>
+          <h4>Method</h4>
+          <ol><li>Heat oven to 200°C (400°F).</li><li>Chop vegetables and toss with olive oil and pepper.</li><li>Roast 18–22 minutes until tender.</li><li>Serve over cooked quinoa with lemon and parsley.</li></ol>
+        </div>
+      </article>
+      <article class="rc">
+        <header style="background:#b4573b"><small>Dinner · Recipe 031</small><h3>Garlic Lemon Baked Salmon</h3></header>
+        <div class="meta"><div>Prep<b>8 min</b></div><div>Cook<b>15 min</b></div><div>Serves<b>2</b></div><div>Level<b>Easy</b></div></div>
+        <div class="body">
+          <h4>Ingredients</h4>
+          <ul><li>2 salmon fillets</li><li>1 lemon</li><li>2 garlic cloves</li><li>1 tsp olive oil</li><li>Green beans</li><li>Black pepper</li></ul>
+          <h4>Method</h4>
+          <ol><li>Heat oven to 200°C (400°F).</li><li>Place salmon on a lined tray; add garlic, lemon and oil.</li><li>Bake 12–15 minutes or until cooked to 63°C (145°F).</li><li>Serve with steamed green beans.</li></ol>
+        </div>
+      </article>
+    </div>
+    <p class="fine" style="text-align:center">Carbohydrate content varies with brands and portions. If you count carbohydrates, calculate each recipe with the exact ingredients and serving size you prepare.</p>
+    <p style="text-align:center;margin-top:22px"><a class="btn" data-cta href="#">Get all 100 recipes – $14.99</a></p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap" style="max-width:760px;text-align:center">
+    <span class="tag">Free bonus</span>
+    <h2>Bonus: The Beginner’s Guide to 7 Everyday Herbs</h2>
+    <p class="lead">A 10-page illustrated reference to the herbs and spices already in your kitchen. For each one you get its traditional use, what research says, easy ways to cook with it, and safety notes.</p>
+    <div class="chips"><span>Ginger</span><span>Turmeric</span><span>Peppermint</span><span>Chamomile</span><span>Rosemary</span><span>Garlic</span><span>Cinnamon</span></div>
+    <p style="color:var(--muted)">Plus a quick-reference comparison table and a list of trusted sources for further reading.</p>
+    <p class="fine">Educational content only. Not medical advice.</p>
+  </div>
+</section>
+
+<section id="buy">
+  <div class="wrap">
+    <h2>Get your 100 recipes and cook with confidence tonight</h2>
+    <div class="offer">
+      <span class="tag">Instant digital download</span>
+      <div class="price">$14.99</div>
+      <div class="fine" style="margin:0">One-time payment · about 15¢ per recipe · no subscription</div>
+      <ul>
+        <li>100 diabetes-friendly recipes (PDF)</li>
+        <li>8 categories, from breakfast to drinks</li>
+        <li>Prep and cook time on every recipe</li>
+        <li>Complete index for quick browsing</li>
+        <li>Free bonus: Beginner’s Guide to 7 Everyday Herbs (PDF)</li>
+        <li>7-day money-back guarantee</li>
+      </ul>
+      <a class="btn" data-cta href="#">Yes, send me the 100 recipes</a>
+      <p class="fine">Secure checkout. Access immediately after payment.</p>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap" style="max-width:760px">
+    <h2>Questions</h2>
+    <details open><summary>Does it include carbs and calories?</summary><p>No. This is a recipe collection built around simple ingredients, and it does not list nutrition values. If you count carbs, you can calculate them from the ingredients, and your doctor or dietitian can help you set your targets.</p></details>
+    <details open><summary>How do I receive it?</summary><p>You get a PDF download right after payment. It works on phone, tablet and computer, and you can print it.</p></details>
+    <details open><summary>What if it’s not for me?</summary><p>You’re covered by a 7-day money-back guarantee. Ask for a refund through your purchase receipt and it’s handled by the payment platform.</p></details>
+    <details open><summary>Will these recipes treat or control my diabetes?</summary><p>No. This is a cookbook, not medical advice. Always follow the plan your healthcare team gives you.</p></details>
+    <details open><summary>Do I need special ingredients?</summary><p>No. Recipes use common supermarket ingredients.</p></details>
+  </div>
+</section>
+
+<section>
+  <div class="wrap" style="max-width:700px;text-align:center">
+    <span class="tag">About</span>
+    <h2>Made by Diabetes Friendly Eats</h2>
+    <p style="color:var(--muted)">Diabetes Friendly Eats creates simple recipe collections for people who want more variety at the table, without complicated cooking. Our goal is simple: easy recipes, everyday ingredients and clear steps, so deciding what to cook is never the hard part.</p>
+    <p class="fine">Our recipes are for inspiration and are not medical advice. Always follow the plan your healthcare team gives you.</p>
+  </div>
+</section>
+
+<section style="text-align:center">
+  <div class="wrap" style="max-width:640px">
+    <h2>Tonight, you could already know what’s for dinner</h2>
+    <p class="lead">100 recipes for $14.99. Download the PDF in a minute, and cook them again and again.</p>
+    <a class="btn" data-cta href="#">Get the cookbook – $14.99</a>
+  </div>
+</section>
+
+<p class="disc"><b>Made by Diabetes Friendly Eats.</b> This ebook is for informational purposes only and is not a substitute for professional medical advice, diagnosis or treatment. Talk to your doctor or a registered dietitian about your own dietary needs.</p>
+
+<div class="sticky"><span>100 recipes · $14.99</span><a class="btn" data-cta href="#">Get it</a></div>
+
+<script>
+var CHECKOUT_URL = "https://pay.hotmart.com/B108288200Y";
+document.querySelectorAll("[data-cta]").forEach(function(a){a.href = CHECKOUT_URL;});
+</script>
+</body>
+</html>
